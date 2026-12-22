@@ -15,17 +15,11 @@ jobs:
           - lint_jsonnet
           - lint_yaml
           - lint_adoc
+          - lint_editorconfig
     steps:
       - uses: actions/checkout@v6
       - name: Run ${{ matrix.command }}
         run: make ${{ matrix.command }}
-  editorconfig:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: snow-actions/eclint@v1.0.1
-        with:
-          args: 'check'
   test:
     runs-on: ubuntu-latest
     defaults:

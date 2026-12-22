@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/projectsyn/commodore-component-template.git",
-  "commit": "0467318f7556e7003d16ce74a483f3a0be108f81",
+  "commit": "4930e541f87103cd9612e30f4b5b642ff9ddaa67",
   "checkout": "main",
   "context": {
     "cookiecutter": {
@@ -25,7 +25,7 @@
       "github_name": "component-storageclass",
       "github_url": "https://github.com/projectsyn/component-storageclass",
       "_template": "https://github.com/projectsyn/commodore-component-template.git",
-      "_commit": "0467318f7556e7003d16ce74a483f3a0be108f81"
+      "_commit": "4930e541f87103cd9612e30f4b5b642ff9ddaa67"
     }
   },
   "directory": null
